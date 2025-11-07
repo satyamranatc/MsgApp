@@ -2,10 +2,11 @@ import { useState, useEffect } from 'react'
 import { useNavigate } from 'react-router-dom'
 import { ArrowLeft, UserPlus, Users, GraduationCap, LogOut, Shield } from 'lucide-react'
 import axios from 'axios'
+import { API_BASE_URL } from '../config'
 import { useAuth } from '../context/AuthContext'
 import PageWrapper from '../components/PageWrapper'
 
-const API_URL = 'http://localhost:5000/api'
+const API_URL = API_BASE_URL
 
 function AdminPanel() {
   const navigate = useNavigate()
@@ -219,7 +220,7 @@ function AdminPanel() {
                   value={name}
                   onChange={(e) => setName(e.target.value)}
                   placeholder="Teacher name"
-                  className="w-full px-4 py-2 bg-[var(--bg-primary)] border border-[#2a2a2a] text-white placeholder-[#808080] rounded-lg focus:ring-2 focus:ring-white focus:border-transparent transition-all"
+                  className="w-full px-4 py-2 bg-(--bg-primary) border border-[#2a2a2a] text-white placeholder-[#808080] rounded-lg focus:ring-2 focus:ring-white focus:border-transparent transition-all"
                   required
                 />
               </div>
@@ -232,7 +233,7 @@ function AdminPanel() {
                   value={email}
                   onChange={(e) => setEmail(e.target.value)}
                   placeholder="teacher@example.com"
-                  className="w-full px-4 py-2 bg-[var(--bg-primary)] border border-[#2a2a2a] text-white placeholder-[#808080] rounded-lg focus:ring-2 focus:ring-white focus:border-transparent transition-all"
+                  className="w-full px-4 py-2 bg-(--bg-primary) border border-[#2a2a2a] text-white placeholder-[#808080] rounded-lg focus:ring-2 focus:ring-white focus:border-transparent transition-all"
                   required
                 />
               </div>
@@ -246,7 +247,7 @@ function AdminPanel() {
                   onChange={(e) => setPassword(e.target.value)}
                   placeholder="Minimum 6 characters"
                   minLength="6"
-                  className="w-full px-4 py-2 bg-[var(--bg-primary)] border border-[#2a2a2a] text-white placeholder-[#808080] rounded-lg focus:ring-2 focus:ring-white focus:border-transparent transition-all"
+                  className="w-full px-4 py-2 bg-(--bg-primary) border border-[#2a2a2a] text-white placeholder-[#808080] rounded-lg focus:ring-2 focus:ring-white focus:border-transparent transition-all"
                   required
                 />
               </div>

@@ -2,10 +2,11 @@ import { useState, useEffect } from 'react'
 import { useNavigate } from 'react-router-dom'
 import { GraduationCap, Plus, LogIn, User, LogOut } from 'lucide-react'
 import axios from 'axios'
+import { API_BASE_URL } from '../config'
 import { useAuth } from '../context/AuthContext'
 import PageWrapper from '../components/PageWrapper'
 
-const API_URL = 'http://localhost:5000/api'
+const API_URL = API_BASE_URL
 
 function Home() {
   const navigate = useNavigate()
@@ -87,7 +88,7 @@ function Home() {
   // Show loading state while checking classes
   if (loading) {
     return (
-      <div className="min-h-screen flex items-center justify-center bg-[var(--bg-primary)]">
+      <div className="min-h-screen flex items-center justify-center bg-(--bg-primary)">
         <div className="animate-spin rounded-full h-12 w-12 border-b-2 border-white"></div>
       </div>
     )

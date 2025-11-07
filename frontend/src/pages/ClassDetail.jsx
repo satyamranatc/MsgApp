@@ -2,11 +2,12 @@ import { useState, useEffect } from 'react'
 import { useParams, useNavigate } from 'react-router-dom'
 import { ArrowLeft, GraduationCap, Plus, Bell, User, LogIn, CheckCircle, Clock, XCircle } from 'lucide-react'
 import axios from 'axios'
+import { API_BASE_URL } from '../config'
 import { useAuth } from '../context/AuthContext'
 import { renderTextWithLinks } from '../utils/linkify.jsx'
 import PageWrapper from '../components/PageWrapper'
 
-const API_URL = 'http://localhost:5000/api'
+const API_URL = API_BASE_URL
 
 function ClassDetail() {
   const { id } = useParams()
@@ -550,7 +551,7 @@ function ClassDetail() {
                   value={title}
                   onChange={(e) => setTitle(e.target.value)}
                   placeholder="Enter announcement title"
-                  className="w-full px-4 py-2 bg-[var(--bg-primary)] border border-[#2a2a2a] text-white placeholder-[#808080] rounded-lg focus:ring-2 focus:ring-white focus:border-transparent transition-all"
+                  className="w-full px-4 py-2 bg-(--bg-primary) border border-[#2a2a2a] text-white placeholder-[#808080] rounded-lg focus:ring-2 focus:ring-white focus:border-transparent transition-all"
                   required
                 />
               </div>
@@ -563,7 +564,7 @@ function ClassDetail() {
                   onChange={(e) => setContent(e.target.value)}
                   placeholder="Write your announcement... (Links will be automatically clickable)"
                   rows="6"
-                  className="w-full px-4 py-2 bg-[var(--bg-primary)] border border-[#2a2a2a] text-white placeholder-[#808080] rounded-lg focus:ring-2 focus:ring-white focus:border-transparent transition-all"
+                  className="w-full px-4 py-2 bg-(--bg-primary) border border-[#2a2a2a] text-white placeholder-[#808080] rounded-lg focus:ring-2 focus:ring-white focus:border-transparent transition-all"
                   required
                 />
                 <p className="mt-1 text-xs text-[#808080] font-light">
@@ -612,7 +613,7 @@ function ClassDetail() {
                   onChange={(e) => setJoinClassCode(e.target.value.toUpperCase())}
                   placeholder="Enter 6-digit code"
                   maxLength="6"
-                  className="w-full px-4 py-2 bg-[var(--bg-primary)] border border-[#2a2a2a] text-white placeholder-[#808080] rounded-lg focus:ring-2 focus:ring-white focus:border-transparent text-center text-2xl font-mono tracking-widest transition-all"
+                  className="w-full px-4 py-2 bg-(--bg-primary) border border-[#2a2a2a] text-white placeholder-[#808080] rounded-lg focus:ring-2 focus:ring-white focus:border-transparent text-center text-2xl font-mono tracking-widest transition-all"
                   required
                 />
               </div>

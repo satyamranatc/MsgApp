@@ -2,10 +2,11 @@ import { useState, useEffect } from 'react'
 import { useNavigate } from 'react-router-dom'
 import { ArrowLeft, Search, Calendar, Users, FileText, LogOut, Filter } from 'lucide-react'
 import axios from 'axios'
+import { API_BASE_URL } from '../config'
 import { useAuth } from '../context/AuthContext'
 import PageWrapper from '../components/PageWrapper'
 
-const API_URL = 'http://localhost:5000/api'
+const API_URL = API_BASE_URL
 
 function AttendanceView() {
   const navigate = useNavigate()

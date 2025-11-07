@@ -6,7 +6,7 @@ function PageWrapper({ children, className = '', fullWidth = false }) {
   const isDark = theme === 'dark'
 
   return (
-    <div className="relative min-h-screen bg-[var(--bg-primary)] text-[var(--text-primary)] transition-colors">
+    <div className="relative min-h-screen bg-(--bg-primary) text-(--text-primary) transition-colors">
       <div className="pointer-events-none absolute inset-0 -z-10 overflow-hidden">
         {isDark ? (
           <>

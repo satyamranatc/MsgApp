@@ -15,8 +15,8 @@ const ProtectedRoute = ({ children }) => {
 
   if (loading) {
     return (
-      <div className="min-h-screen flex items-center justify-center bg-[var(--bg-primary)] transition-colors">
-        <div className="animate-spin rounded-full h-12 w-12 border-b-2 border-[var(--text-primary)]"></div>
+      <div className="min-h-screen flex items-center justify-center bg-(--bg-primary) transition-colors">
+        <div className="animate-spin rounded-full h-12 w-12 border-b-2 border-(--text-primary)"></div>
       </div>
     )
   }
@@ -76,7 +76,7 @@ function AppRoutes() {
 function App() {
   return (
     <AuthProvider>
-      <div className="min-h-screen bg-[var(--bg-primary)] transition-colors">
+      <div className="min-h-screen bg-(--bg-primary) transition-colors">
         <ThemeToggle />
         <AppRoutes />
       </div>

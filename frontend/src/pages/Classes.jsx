@@ -2,10 +2,11 @@ import { useState, useEffect } from 'react'
 import { useNavigate } from 'react-router-dom'
 import { GraduationCap, Plus, LogIn, User, LogOut, Shield, FileText } from 'lucide-react'
 import axios from 'axios'
+import { API_BASE_URL } from '../config'
 import { useAuth } from '../context/AuthContext'
 import PageWrapper from '../components/PageWrapper'
 
-const API_URL = 'http://localhost:5000/api'
+const API_URL = API_BASE_URL
 
 function Classes() {
   const navigate = useNavigate()
@@ -327,7 +328,7 @@ function Classes() {
                     value={className}
                     onChange={(e) => setClassName(e.target.value)}
                     placeholder="e.g., Mathematics 101"
-                    className="w-full px-4 py-2 bg-[var(--bg-primary)] border border-[#2a2a2a] text-white placeholder-[#808080] rounded-lg focus:ring-2 focus:ring-white focus:border-transparent transition-all"
+                    className="w-full px-4 py-2 bg-(--bg-primary) border border-[#2a2a2a] text-white placeholder-[#808080] rounded-lg focus:ring-2 focus:ring-white focus:border-transparent transition-all"
                     required
                   />
                 </div>
@@ -340,7 +341,7 @@ function Classes() {
                     onChange={(e) => setDescription(e.target.value)}
                     placeholder="Add a description for your class"
                     rows="3"
-                    className="w-full px-4 py-2 bg-[var(--bg-primary)] border border-[#2a2a2a] text-white placeholder-[#808080] rounded-lg focus:ring-2 focus:ring-white focus:border-transparent transition-all"
+                    className="w-full px-4 py-2 bg-(--bg-primary) border border-[#2a2a2a] text-white placeholder-[#808080] rounded-lg focus:ring-2 focus:ring-white focus:border-transparent transition-all"
                   />
                 </div>
                 <div className="flex gap-3">
@@ -384,7 +385,7 @@ function Classes() {
                     onChange={(e) => setClassCode(e.target.value.toUpperCase())}
                     placeholder="Enter 6-digit code"
                     maxLength="6"
-                    className="w-full px-4 py-2 bg-[var(--bg-primary)] border border-[#2a2a2a] text-white placeholder-[#808080] rounded-lg focus:ring-2 focus:ring-white focus:border-transparent text-center text-2xl font-mono tracking-widest transition-all"
+                    className="w-full px-4 py-2 bg-(--bg-primary) border border-[#2a2a2a] text-white placeholder-[#808080] rounded-lg focus:ring-2 focus:ring-white focus:border-transparent text-center text-2xl font-mono tracking-widest transition-all"
                     required
                   />
                 </div>
